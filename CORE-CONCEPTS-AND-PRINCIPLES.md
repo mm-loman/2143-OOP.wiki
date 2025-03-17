@@ -58,3 +58,9 @@ A variable unique to a specific object created from a class. Each instance varia
 > &nbsp;&nbsp;A2.type = Snake
 
 # _CORE PRINCIPLES_
+
+## Polymorphism  
+
+## Inheritance  
+
+## Encapsulation  
