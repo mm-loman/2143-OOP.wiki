@@ -1,4 +1,4 @@
-# _CORE OOP CONCEPTS_
+# _CORE CONCEPTS_
 
 ## Class
 
@@ -56,3 +56,5 @@ A variable unique to a specific object created from a class. Each instance varia
 > // Instance variables  
 > &nbsp;&nbsp;A1.type = Buffalo  
 > &nbsp;&nbsp;A2.type = Snake
+
+# _CORE PRINCIPLES_
