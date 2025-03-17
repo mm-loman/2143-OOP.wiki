@@ -1,4 +1,4 @@
-# **OOP Wiki**
-
-### Defining Object Oriented Programming terminology
+# **OOP Wiki**  
+ 
+Defining Object Oriented Programming terminology
 
