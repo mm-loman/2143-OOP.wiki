@@ -2,6 +2,6 @@
  
 Defining Object Oriented Programming terminology
 
-## Core Concepts and Principles
+### Core Concepts and Principles
 
-## Access Control and Scope
+### Access Control and Scope
